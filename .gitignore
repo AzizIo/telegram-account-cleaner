@@ -205,3 +205,7 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+Sessions/*.session
+unsubscribed.log
+__pycache__/
